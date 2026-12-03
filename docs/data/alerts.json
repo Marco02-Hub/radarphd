@@ -2,6 +2,41 @@
  {
   "kind": "new_position",
   "uni": "UK",
+  "text": "Nuova posizione UK: PhD Studentship: Machine Learning and Advanced Mesh Deformation for Coupled Fluid–Structure Simulations",
+  "url": "https://www.jobs.ac.uk/job/DTV080/phd-studentship-machine-learning-and-advanced-mesh-deformation-for-coupled-fluidstructure-simulations",
+  "created_at": "2026-12-03T07:33:26+00:00"
+ },
+ {
+  "kind": "new_position",
+  "uni": "UK",
+  "text": "Nuova posizione UK: PhD Studentship: EPSRC IDLA Studentship - Fusion of Multi-Modal Data in Nonlinear System Modelling by using Machine Learning techniques",
+  "url": "https://www.jobs.ac.uk/job/DTV481/phd-studentship-epsrc-idla-studentship-fusion-of-multi-modal-data-in-nonlinear-system-modelling-by-using-machine-learning-techniques",
+  "created_at": "2026-12-03T07:33:26+00:00"
+ },
+ {
+  "kind": "new_position",
+  "uni": "UK",
+  "text": "Nuova posizione UK: PhD Studentship: AI‑Driven Optimisation of Material Validation in PM-HIP",
+  "url": "https://www.jobs.ac.uk/job/DTV275/phd-studentship-aidriven-optimisation-of-material-validation-in-pm-hip",
+  "created_at": "2026-12-03T07:33:26+00:00"
+ },
+ {
+  "kind": "new_position",
+  "uni": "UK",
+  "text": "Nuova posizione UK: (FSE PhD President's Doctoral Scholarship) Sensing Sound: Additive Manufacturing Enabled Metallic Metamaterials for Enhanced Acoustic Perception",
+  "url": "https://www.jobs.ac.uk/job/DTV395/fse-phd-presidents-doctoral-scholarship-sensing-sound-additive-manufacturing-enabled-metallic-metamaterials-for-enhanced-acoustic-perception",
+  "created_at": "2026-12-03T07:33:26+00:00"
+ },
+ {
+  "kind": "page_changed",
+  "uni": "MIT",
+  "text": "MIT: pagina modificata — AeroAstro graduate admission",
+  "url": "https://aeroastro.mit.edu/education/graduate-admission/",
+  "created_at": "2026-12-03T07:33:26+00:00"
+ },
+ {
+  "kind": "new_position",
+  "uni": "UK",
   "text": "Nuova posizione UK: PhD Studentship: Artificial Intelligence for Accelerating Unsteady Fluid Flow Simulations",
   "url": "https://www.jobs.ac.uk/job/DTU834/phd-studentship-artificial-intelligence-for-accelerating-unsteady-fluid-flow-simulations",
   "created_at": "2026-12-02T02:44:27+00:00"
@@ -662,41 +697,6 @@
   "uni": "ETH",
   "text": "ETH: «Doctoral Position in Generative AI-Based, Computational Design Methods for Engineering Design 100%, Zurich, fixed-term 02.10.2026                 |                 Engineering Design and Computing Laboratory» scade tra 4 giorni",
   "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_tezsMpGlVuLvSND8CC",
-  "created_at": "2026-10-28T05:55:48+00:00"
- },
- {
-  "kind": "new_position",
-  "uni": "UK",
-  "text": "Nuova posizione UK: PhD Studentship: AI Optimisation of Green Roofs and Facades for Low-Carbon, Heat-Resilient Buildings",
-  "url": "https://www.jobs.ac.uk/job/DTH043/phd-studentship-ai-optimisation-of-green-roofs-and-facades-for-low-carbon-heat-resilient-buildings",
-  "created_at": "2026-10-28T05:55:48+00:00"
- },
- {
-  "kind": "new_position",
-  "uni": "UK",
-  "text": "Nuova posizione UK: PhD in Physics-Aware Graph Neural Networks for Robust Short-Term Visibility Forecasting",
-  "url": "https://www.jobs.ac.uk/job/DTK857/phd-in-physics-aware-graph-neural-networks-for-robust-short-term-visibility-forecasting",
-  "created_at": "2026-10-28T05:55:48+00:00"
- },
- {
-  "kind": "new_position",
-  "uni": "UK",
-  "text": "Nuova posizione UK: PhD Studentship: Sovereign Agentic AI: Distilling Small Language Model Agents for Local Deployment",
-  "url": "https://www.jobs.ac.uk/job/DTK885/phd-studentship-sovereign-agentic-ai-distilling-small-language-model-agents-for-local-deployment",
-  "created_at": "2026-10-28T05:55:48+00:00"
- },
- {
-  "kind": "new_position",
-  "uni": "UK",
-  "text": "Nuova posizione UK: PhD Studentship: Integrating Machine Learning with One Health Frameworks to Quantify Disease Transmission Pathways between Wildlife and the Environment",
-  "url": "https://www.jobs.ac.uk/job/DTL059/phd-studentship-integrating-machine-learning-with-one-health-frameworks-to-quantify-disease-transmission-pathways-between-wildlife-and-the-environment",
-  "created_at": "2026-10-28T05:55:48+00:00"
- },
- {
-  "kind": "new_position",
-  "uni": "UK",
-  "text": "Nuova posizione UK: PhD Studentship: AI and Image Processing for Diabetic Retinopathy (DR) Smart Cameras",
-  "url": "https://www.jobs.ac.uk/job/DTL063/phd-studentship-ai-and-image-processing-for-diabetic-retinopathy-dr-smart-cameras",
   "created_at": "2026-10-28T05:55:48+00:00"
  }
 ]
