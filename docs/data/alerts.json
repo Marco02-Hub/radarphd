@@ -1,5 +1,33 @@
 [
  {
+  "kind": "new_position",
+  "uni": "UK",
+  "text": "Nuova posizione UK: PhD Studentship - High-Throughput Formulation and AI-Guided Optimisation of Advanced Thermal Interface Materials for Offshore Wind Generators",
+  "url": "https://www.jobs.ac.uk/job/DTW182/phd-studentship-high-throughput-formulation-and-ai-guided-optimisation-of-advanced-thermal-interface-materials-for-offshore-wind-generators",
+  "created_at": "2026-12-04T20:56:08+00:00"
+ },
+ {
+  "kind": "new_position",
+  "uni": "UK",
+  "text": "Nuova posizione UK: PhD Studentship - AI-Enabled 4D Imaging of Defect-Sensitive Damage in Metal Matrix Composites for Space Structures",
+  "url": "https://www.jobs.ac.uk/job/DTW189/phd-studentship-ai-enabled-4d-imaging-of-defect-sensitive-damage-in-metal-matrix-composites-for-space-structures",
+  "created_at": "2026-12-04T20:56:08+00:00"
+ },
+ {
+  "kind": "new_position",
+  "uni": "UK",
+  "text": "Nuova posizione UK: PhD Studentship: Development of an integrated EMAT-laser system for in-process quality monitoring in harsh manufacturing environments",
+  "url": "https://www.jobs.ac.uk/job/DTW255/phd-studentship-development-of-an-integrated-emat-laser-system-for-in-process-quality-monitoring-in-harsh-manufacturing-environments",
+  "created_at": "2026-12-04T20:56:08+00:00"
+ },
+ {
+  "kind": "new_position",
+  "uni": "UK",
+  "text": "Nuova posizione UK: PhD Studentship: Nonlinear Dynamics/Vibration Attenuation: Shock and Vibration Mitigation in Rotary Steerable Tools",
+  "url": "https://www.jobs.ac.uk/job/DTW046/phd-studentship-nonlinear-dynamics-vibration-attenuation-shock-and-vibration-mitigation-in-rotary-steerable-tools",
+  "created_at": "2026-12-04T20:56:08+00:00"
+ },
+ {
   "kind": "deadline_soon",
   "uni": "UK",
   "text": "UK: «(FSE PhD President's Doctoral Scholarship) Sensing Sound: Additive Manufacturing Enabled Metallic Metamaterials for Enhanced Acoustic Perception» scade tra 14 giorni",
@@ -670,33 +698,5 @@
   "text": "Nuova posizione UK: PhD in Computing Sciences and Artificial Intelligence",
   "url": "https://www.jobs.ac.uk/job/DTK444/phd-in-computing-sciences-and-artificial-intelligence",
   "created_at": "2026-11-03T14:23:48+00:00"
- },
- {
-  "kind": "new_position",
-  "uni": "UK",
-  "text": "Nuova posizione UK: PhD Studentship: AI-Driven Condition Monitoring System for Offshore Wind Generators",
-  "url": "https://www.jobs.ac.uk/job/DTM858/phd-studentship-ai-driven-condition-monitoring-system-for-offshore-wind-generators",
-  "created_at": "2026-11-03T01:02:26+00:00"
- },
- {
-  "kind": "new_position",
-  "uni": "UK",
-  "text": "Nuova posizione UK: PhD Studentship: Machine Learning-Guided Engineering of Next-Generation Cancer Therapeutics",
-  "url": "https://www.jobs.ac.uk/job/DTM835/phd-studentship-machine-learning-guided-engineering-of-next-generation-cancer-therapeutics",
-  "created_at": "2026-11-02T16:08:31+00:00"
- },
- {
-  "kind": "new_position",
-  "uni": "UK",
-  "text": "Nuova posizione UK: PhD Studentship: Distributed Machine Learning over Mobile Networks",
-  "url": "https://www.jobs.ac.uk/job/DTL941/phd-studentship-distributed-machine-learning-over-mobile-networks",
-  "created_at": "2026-11-02T16:08:31+00:00"
- },
- {
-  "kind": "new_position",
-  "uni": "UK",
-  "text": "Nuova posizione UK: PhD Studentship: Composite Phase Change Materials for Off-Grid Thermal Energy Storage",
-  "url": "https://www.jobs.ac.uk/job/DTM705/phd-studentship-composite-phase-change-materials-for-off-grid-thermal-energy-storage",
-  "created_at": "2026-11-02T16:08:31+00:00"
  }
 ]
