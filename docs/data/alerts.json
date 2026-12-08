@@ -1,5 +1,33 @@
 [
  {
+  "kind": "new_position",
+  "uni": "UK",
+  "text": "Nuova posizione UK: EPSRC DLA Studentship - AI-Driven Design of Robust Genetic Circuits",
+  "url": "https://www.jobs.ac.uk/job/DTW831/epsrc-dla-studentship-ai-driven-design-of-robust-genetic-circuits",
+  "created_at": "2026-12-08T02:08:17+00:00"
+ },
+ {
+  "kind": "new_position",
+  "uni": "UK",
+  "text": "Nuova posizione UK: EPSRC IDLA Studentship with UK Atomic Energy Authority (UKAEA) - Recurrent Neural Operator++: A Foundation Model for Constitutive Description of Solids",
+  "url": "https://www.jobs.ac.uk/job/DTW817/epsrc-idla-studentship-with-uk-atomic-energy-authority-ukaea-recurrent-neural-operator-a-foundation-model-for-constitutive-description-of-solids",
+  "created_at": "2026-12-08T02:08:17+00:00"
+ },
+ {
+  "kind": "new_position",
+  "uni": "Oxford",
+  "text": "Nuova posizione Oxford: Research Studentship in Understanding the Evolutionary Behaviour of Adiabatic Shear Bands (ASB)",
+  "url": "https://eng.ox.ac.uk/study/research-studentships/research-studentship-in-evolutionary-behaviour-of-adiabatic-shear-bands",
+  "created_at": "2026-12-08T02:08:17+00:00"
+ },
+ {
+  "kind": "page_changed",
+  "uni": "EPFL",
+  "text": "EPFL: pagina modificata — Scuola dottorale EDME (Mechanics)",
+  "url": "https://www.epfl.ch/education/phd/edme-mechanics/",
+  "created_at": "2026-12-08T02:08:17+00:00"
+ },
+ {
   "kind": "deadline_soon",
   "uni": "UK",
   "text": "UK: «PhD in Computational Mechanics and Data-Driven Modelling of Composite Materials» scade tra 14 giorni",
@@ -670,33 +698,5 @@
   "text": "Nuova posizione Imperial: PhD Studentship in Advanced Nonlinear Vibration Control for Turbomachinery Blades (Dr Ludovic Renson)",
   "url": "https://www.imperial.ac.uk/mechanical-engineering/study/phd/phd-opportunities/current-phd-studentships/#tabpanel_1857415",
   "created_at": "2026-11-05T06:54:21+00:00"
- },
- {
-  "kind": "page_changed",
-  "uni": "Cambridge",
-  "text": "Cambridge: pagina modificata — Funding opportunities for applicants",
-  "url": "https://www.eng.cam.ac.uk/postgraduates/funding-opportunities-applicants",
-  "created_at": "2026-11-04T19:49:53+00:00"
- },
- {
-  "kind": "page_changed",
-  "uni": "Cambridge",
-  "text": "Cambridge: pagina modificata — PhD in Engineering",
-  "url": "https://www.eng.cam.ac.uk/postgraduates/postgraduate-courses/phd-engineering",
-  "created_at": "2026-11-04T19:49:53+00:00"
- },
- {
-  "kind": "new_position",
-  "uni": "ETH",
-  "text": "Nuova posizione ETH: Doctoral Position in Machine Learning for Engineering Design 100%, Zurich, fixed-term 04.11.2026                 |                 Department of Mechanical and Process Engineering (D-MAVT)",
-  "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_AUmT7tc75KfdQZK3sA",
-  "created_at": "2026-11-04T19:49:53+00:00"
- },
- {
-  "kind": "new_position",
-  "uni": "UK",
-  "text": "Nuova posizione UK: PhD in Statistics and Machine Learning",
-  "url": "https://www.jobs.ac.uk/job/DTK431/phd-in-statistics-and-machine-learning",
-  "created_at": "2026-11-03T14:23:48+00:00"
  }
 ]
