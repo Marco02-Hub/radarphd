@@ -2,6 +2,34 @@
  {
   "kind": "new_position",
   "uni": "UK",
+  "text": "Nuova posizione UK: PhD Studentship in Designing Computing-in-Memory Architectures for Logic-Based AI Accelerators: Inference and Training",
+  "url": "https://www.jobs.ac.uk/job/DTX152/phd-studentship-in-designing-computing-in-memory-architectures-for-logic-based-ai-accelerators-inference-and-training",
+  "created_at": "2026-12-08T18:37:19+00:00"
+ },
+ {
+  "kind": "new_position",
+  "uni": "UK",
+  "text": "Nuova posizione UK: PhD Studentship: Robotics and AI for the recovery of critical material magnets from end-of-life products",
+  "url": "https://www.jobs.ac.uk/job/DTX093/phd-studentship-robotics-and-ai-for-the-recovery-of-critical-material-magnets-from-end-of-life-products",
+  "created_at": "2026-12-08T18:37:19+00:00"
+ },
+ {
+  "kind": "new_position",
+  "uni": "UK",
+  "text": "Nuova posizione UK: PhD Studentship in Mechanical Engineering - Solid Particle Erosion in Aero-Engine Flows: From Particle Transport to Surface Damage",
+  "url": "https://www.jobs.ac.uk/job/DTX128/phd-studentship-in-mechanical-engineering-solid-particle-erosion-in-aero-engine-flows-from-particle-transport-to-surface-damage",
+  "created_at": "2026-12-08T18:37:19+00:00"
+ },
+ {
+  "kind": "new_position",
+  "uni": "UK",
+  "text": "Nuova posizione UK: EPSRC DLA Studentship - Atomistically-informed Modelling of Multiphase Detonation",
+  "url": "https://www.jobs.ac.uk/job/DTW837/epsrc-dla-studentship-atomistically-informed-modelling-of-multiphase-detonation",
+  "created_at": "2026-12-08T18:37:19+00:00"
+ },
+ {
+  "kind": "new_position",
+  "uni": "UK",
   "text": "Nuova posizione UK: EPSRC DLA Studentship - AI-Driven Design of Robust Genetic Circuits",
   "url": "https://www.jobs.ac.uk/job/DTW831/epsrc-dla-studentship-ai-driven-design-of-robust-genetic-circuits",
   "created_at": "2026-12-08T02:08:17+00:00"
@@ -670,33 +698,5 @@
   "text": "Nuova posizione UK: PhD Studentship: Market-Based Solutions for Sustainable Aviation Under Multiagent Intelligence",
   "url": "https://www.jobs.ac.uk/job/DTO148/phd-studentship-market-based-solutions-for-sustainable-aviation-under-multiagent-intelligence",
   "created_at": "2026-11-05T20:02:13+00:00"
- },
- {
-  "kind": "new_position",
-  "uni": "UK",
-  "text": "Nuova posizione UK: PhD Studentship: Reporting what pilots can see: a collaborative system for sharing contrail observations across airlines and air traffic management",
-  "url": "https://www.jobs.ac.uk/job/DTO155/phd-studentship-reporting-what-pilots-can-see-a-collaborative-system-for-sharing-contrail-observations-across-airlines-and-air-traffic-management",
-  "created_at": "2026-11-05T20:02:13+00:00"
- },
- {
-  "kind": "new_position",
-  "uni": "UK",
-  "text": "Nuova posizione UK: PhD Studentship: AI-Driven fault diagnosis for wind turbine generators",
-  "url": "https://www.jobs.ac.uk/job/DTN740/phd-studentship-ai-driven-fault-diagnosis-for-wind-turbine-generators",
-  "created_at": "2026-11-05T06:54:21+00:00"
- },
- {
-  "kind": "new_position",
-  "uni": "Imperial",
-  "text": "Nuova posizione Imperial: PhD Studentship in Nonlinear Aeroelastic Model Identification Using Physics-Enhanced Machine Learning Approach (Dr Ludovic Renson)",
-  "url": "https://www.imperial.ac.uk/mechanical-engineering/study/phd/phd-opportunities/current-phd-studentships/#tabpanel_1857450",
-  "created_at": "2026-11-05T06:54:21+00:00"
- },
- {
-  "kind": "new_position",
-  "uni": "Imperial",
-  "text": "Nuova posizione Imperial: PhD Studentship in Advanced Nonlinear Vibration Control for Turbomachinery Blades (Dr Ludovic Renson)",
-  "url": "https://www.imperial.ac.uk/mechanical-engineering/study/phd/phd-opportunities/current-phd-studentships/#tabpanel_1857415",
-  "created_at": "2026-11-05T06:54:21+00:00"
  }
 ]
