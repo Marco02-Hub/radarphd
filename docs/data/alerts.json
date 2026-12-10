@@ -1,5 +1,33 @@
 [
  {
+  "kind": "new_position",
+  "uni": "UK",
+  "text": "Nuova posizione UK: PhD Studentship in Electrical and Electronic Engineering – Tapestry: Plug-and-Play AI for Cheaper, Explainable and Energy-Efficient Chip Design",
+  "url": "https://www.jobs.ac.uk/job/DTX608/phd-studentship-in-electrical-and-electronic-engineering-tapestry-plug-and-play-ai-for-cheaper-explainable-and-energy-efficient-chip-design",
+  "created_at": "2026-12-10T03:12:41+00:00"
+ },
+ {
+  "kind": "new_position",
+  "uni": "UK",
+  "text": "Nuova posizione UK: PhD Studentship: From AI debate to human-AI consensus: Communication protocols for multi-agent collaboration",
+  "url": "https://www.jobs.ac.uk/job/DTX449/phd-studentship-from-ai-debate-to-human-ai-consensus-communication-protocols-for-multi-agent-collaboration",
+  "created_at": "2026-12-10T03:12:41+00:00"
+ },
+ {
+  "kind": "new_position",
+  "uni": "UK",
+  "text": "Nuova posizione UK: PhD Studentship in Mechanical Engineering - Composite Scaffolds for Large Bone Defects",
+  "url": "https://www.jobs.ac.uk/job/DTX548/phd-studentship-in-mechanical-engineering-composite-scaffolds-for-large-bone-defects",
+  "created_at": "2026-12-10T03:12:41+00:00"
+ },
+ {
+  "kind": "new_position",
+  "uni": "UK",
+  "text": "Nuova posizione UK: PhD studentship in Mechanical Engineering - Computational Modelling and Optimisation of EV Transmission High-speed Gears",
+  "url": "https://www.jobs.ac.uk/job/DTX614/phd-studentship-in-mechanical-engineering-computational-modelling-and-optimisation-of-ev-transmission-high-speed-gears",
+  "created_at": "2026-12-10T03:12:41+00:00"
+ },
+ {
   "kind": "page_changed",
   "uni": "Cambridge",
   "text": "Cambridge: pagina modificata — Funding opportunities for applicants",
@@ -669,34 +697,6 @@
   "uni": "UK",
   "text": "Nuova posizione UK: UKRI Funded PhD in Safe Artificial Intelligence",
   "url": "https://www.jobs.ac.uk/job/DTN265/ukri-funded-phd-in-safe-artificial-intelligence",
-  "created_at": "2026-11-05T20:02:13+00:00"
- },
- {
-  "kind": "new_position",
-  "uni": "UK",
-  "text": "Nuova posizione UK: PhD Studentship in Aeronautics: Machine Learning-based Control of Reacting Flow Extreme Events (AE0092)",
-  "url": "https://www.jobs.ac.uk/job/DTO018/phd-studentship-in-aeronautics-machine-learning-based-control-of-reacting-flow-extreme-events-ae0092",
-  "created_at": "2026-11-05T20:02:13+00:00"
- },
- {
-  "kind": "new_position",
-  "uni": "UK",
-  "text": "Nuova posizione UK: PhD Studentship: Building 3D Games and Procedural Worlds with Agentic AI",
-  "url": "https://www.jobs.ac.uk/job/DTN953/phd-studentship-building-3d-games-and-procedural-worlds-with-agentic-ai",
-  "created_at": "2026-11-05T20:02:13+00:00"
- },
- {
-  "kind": "new_position",
-  "uni": "UK",
-  "text": "Nuova posizione UK: PhD Studentship: The dynamical impact of aircraft on clouds and climate",
-  "url": "https://www.jobs.ac.uk/job/DTO125/phd-studentship-the-dynamical-impact-of-aircraft-on-clouds-and-climate",
-  "created_at": "2026-11-05T20:02:13+00:00"
- },
- {
-  "kind": "new_position",
-  "uni": "UK",
-  "text": "Nuova posizione UK: PhD Studentship: Next-Generation Fuels for Net-Zero Aviation",
-  "url": "https://www.jobs.ac.uk/job/DTO134/phd-studentship-next-generation-fuels-for-net-zero-aviation",
   "created_at": "2026-11-05T20:02:13+00:00"
  }
 ]
