@@ -2,6 +2,20 @@
  {
   "kind": "new_position",
   "uni": "UK",
+  "text": "Nuova posizione UK: PhD Studentship: Materials for extreme environments in next-generation energy systems fusion and beyond",
+  "url": "https://www.jobs.ac.uk/job/DTY409/phd-studentship-materials-for-extreme-environments-in-next-generation-energy-systems-fusion-and-beyond",
+  "created_at": "2026-12-12T09:40:27+00:00"
+ },
+ {
+  "kind": "new_position",
+  "uni": "UK",
+  "text": "Nuova posizione UK: PhD Studentship: Silent Owl Flight: Noise Generation by Turbulent Flows over Flexible Aerofoil Trailing Edge",
+  "url": "https://www.jobs.ac.uk/job/DTY364/phd-studentship-silent-owl-flight-noise-generation-by-turbulent-flows-over-flexible-aerofoil-trailing-edge",
+  "created_at": "2026-12-12T09:40:27+00:00"
+ },
+ {
+  "kind": "new_position",
+  "uni": "UK",
   "text": "Nuova posizione UK: PhD Studentship: Physics-Informed Neural Operators for Unsteady Turbomachinery Flows",
   "url": "https://www.jobs.ac.uk/job/DTY335/phd-studentship-physics-informed-neural-operators-for-unsteady-turbomachinery-flows",
   "created_at": "2026-12-11T15:14:33+00:00"
@@ -684,19 +698,5 @@
   "text": "Nuova posizione UK: FSE PhD President's Doctoral Scholarship: Business Model Innovation and Strategic Coordination in Circular Critical Material Value Chains: An Evolutionary and Agent-Based Modelling of Electric Vehicle Batteries",
   "url": "https://www.jobs.ac.uk/job/DTP467/fse-phd-presidents-doctoral-scholarship-business-model-innovation-and-strategic-coordination-in-circular-critical-material-value-chains-an-evolutionary-and-agent-based-modelling-of-electric-vehicle-batteries",
   "created_at": "2026-11-10T19:48:37+00:00"
- },
- {
-  "kind": "deadline_soon",
-  "uni": "UK",
-  "text": "UK: «PhD Studentship: Understanding and preventing shock-induced tissue injury using dynamic nanofluidics» scade tra 14 giorni",
-  "url": "https://www.jobs.ac.uk/job/DTM198/phd-studentship-understanding-and-preventing-shock-induced-tissue-injury-using-dynamic-nanofluidics",
-  "created_at": "2026-11-09T06:41:58+00:00"
- },
- {
-  "kind": "page_changed",
-  "uni": "Cambridge",
-  "text": "Cambridge: pagina modificata — Funding opportunities for applicants",
-  "url": "https://www.eng.cam.ac.uk/postgraduates/funding-opportunities-applicants",
-  "created_at": "2026-11-08T22:11:10+00:00"
  }
 ]
