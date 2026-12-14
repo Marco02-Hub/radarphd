@@ -1,5 +1,12 @@
 [
  {
+  "kind": "deadline_soon",
+  "uni": "UK",
+  "text": "UK: «PhD Studentship - MINELOOP: Investigating MINEwater Systems using Closed-LOOP Geothermal Technologies» scade tra 14 giorni",
+  "url": "https://www.jobs.ac.uk/job/DTB963/phd-studentship-mineloop-investigating-minewater-systems-using-closed-loop-geothermal-technologies",
+  "created_at": "2026-12-14T14:16:51+00:00"
+ },
+ {
   "kind": "new_position",
   "uni": "UK",
   "text": "Nuova posizione UK: PhD Studentship: Materials for extreme environments in next-generation energy systems fusion and beyond",
@@ -690,13 +697,6 @@
   "uni": "UK",
   "text": "Nuova posizione UK: FSE PhD President's Doctoral Scholarship: Sensing Urban Heat: Integrating Bicycle-Based Measurements, Local Climate Modelling and Spatial Optimisation",
   "url": "https://www.jobs.ac.uk/job/DTP458/fse-phd-presidents-doctoral-scholarship-sensing-urban-heat-integrating-bicycle-based-measurements-local-climate-modelling-and-spatial-optimisation",
-  "created_at": "2026-11-10T19:48:37+00:00"
- },
- {
-  "kind": "new_position",
-  "uni": "UK",
-  "text": "Nuova posizione UK: FSE PhD President's Doctoral Scholarship: Business Model Innovation and Strategic Coordination in Circular Critical Material Value Chains: An Evolutionary and Agent-Based Modelling of Electric Vehicle Batteries",
-  "url": "https://www.jobs.ac.uk/job/DTP467/fse-phd-presidents-doctoral-scholarship-business-model-innovation-and-strategic-coordination-in-circular-critical-material-value-chains-an-evolutionary-and-agent-based-modelling-of-electric-vehicle-batteries",
   "created_at": "2026-11-10T19:48:37+00:00"
  }
 ]
