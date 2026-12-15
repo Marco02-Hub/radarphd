@@ -1,5 +1,26 @@
 [
  {
+  "kind": "new_position",
+  "uni": "UK",
+  "text": "Nuova posizione UK: PhD Studentship - EPSRC IDLA: Proof-Carrying AI Kernels: Verified Agentic Migration of Arm Neon Code to SVE2 and SME",
+  "url": "https://www.jobs.ac.uk/job/DTZ041/phd-studentship-epsrc-idla-proof-carrying-ai-kernels-verified-agentic-migration-of-arm-neon-code-to-sve2-and-sme",
+  "created_at": "2026-12-15T14:02:14+00:00"
+ },
+ {
+  "kind": "new_position",
+  "uni": "UK",
+  "text": "Nuova posizione UK: PhD Studentship: Developing mechanical testing methods for aerospace materials in liquid hydrogen",
+  "url": "https://www.jobs.ac.uk/job/DTY808/phd-studentship-developing-mechanical-testing-methods-for-aerospace-materials-in-liquid-hydrogen",
+  "created_at": "2026-12-15T14:02:14+00:00"
+ },
+ {
+  "kind": "new_position",
+  "uni": "Oxford",
+  "text": "Nuova posizione Oxford: Research Studentship in Nuclear Graphite Materials and Waste Management",
+  "url": "https://eng.ox.ac.uk/study/research-studentships/research-studentship-in-nuclear-graphite-materials-and-waste-management",
+  "created_at": "2026-12-15T14:02:14+00:00"
+ },
+ {
   "kind": "deadline_soon",
   "uni": "UK",
   "text": "UK: «PhD Studentship - MINELOOP: Investigating MINEwater Systems using Closed-LOOP Geothermal Technologies» scade tra 14 giorni",
@@ -677,26 +698,5 @@
   "text": "Nuova posizione Oxford: British Open-ended Learning and Discovery (BOLD) Research Studentship",
   "url": "https://eng.ox.ac.uk/study/research-studentships/british-open-ended-learning-and-discovery-bold-research-studentship",
   "created_at": "2026-11-11T19:40:22+00:00"
- },
- {
-  "kind": "new_position",
-  "uni": "UK",
-  "text": "Nuova posizione UK: PhD Studentship in Soft Robotics and Embodied Intelligence",
-  "url": "https://www.jobs.ac.uk/job/DTP262/phd-studentship-in-soft-robotics-and-embodied-intelligence",
-  "created_at": "2026-11-10T19:48:37+00:00"
- },
- {
-  "kind": "new_position",
-  "uni": "UK",
-  "text": "Nuova posizione UK: PhD Studentship - (UoM-Peking) Mineral–Fluid–Rock Interactions for Sustainable Subsurface Energy Technologies",
-  "url": "https://www.jobs.ac.uk/job/DTP480/phd-studentship-uom-peking-mineralfluidrock-interactions-for-sustainable-subsurface-energy-technologies",
-  "created_at": "2026-11-10T19:48:37+00:00"
- },
- {
-  "kind": "new_position",
-  "uni": "UK",
-  "text": "Nuova posizione UK: FSE PhD President's Doctoral Scholarship: Sensing Urban Heat: Integrating Bicycle-Based Measurements, Local Climate Modelling and Spatial Optimisation",
-  "url": "https://www.jobs.ac.uk/job/DTP458/fse-phd-presidents-doctoral-scholarship-sensing-urban-heat-integrating-bicycle-based-measurements-local-climate-modelling-and-spatial-optimisation",
-  "created_at": "2026-11-10T19:48:37+00:00"
  }
 ]
