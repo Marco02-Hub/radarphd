@@ -1,5 +1,26 @@
 [
  {
+  "kind": "new_position",
+  "uni": "UK",
+  "text": "Nuova posizione UK: PhD Studentship - Are Digital Measures of Sleep-state Instability in Lewy Body Dementia Related to Cognition?",
+  "url": "https://www.jobs.ac.uk/job/DUA723/phd-studentship-are-digital-measures-of-sleep-state-instability-in-lewy-body-dementia-related-to-cognition",
+  "created_at": "2026-12-21T15:32:33+00:00"
+ },
+ {
+  "kind": "new_position",
+  "uni": "UK",
+  "text": "Nuova posizione UK: PhD Studentship: Developing an AI Agent for Automated Reliability Modelling and Analysis of Complex Engineering Systems",
+  "url": "https://www.jobs.ac.uk/job/DUA955/phd-studentship-developing-an-ai-agent-for-automated-reliability-modelling-and-analysis-of-complex-engineering-systems",
+  "created_at": "2026-12-21T15:32:33+00:00"
+ },
+ {
+  "kind": "new_position",
+  "uni": "ETH",
+  "text": "Nuova posizione ETH: Doctoral Positions in Robot Learning and Soft, Musculoskeletal, and Biohybrid Robotics 100%, Zurich, fixed-term 21.12.2026                 |                 Soft Robotics Lab, Institute for Robotics and Intelligent Systems (IRIS), Department of Mechanical and Process Engineering (D-MAVT)",
+  "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_XjRcvMcoK2GV8aa5DP",
+  "created_at": "2026-12-21T15:32:33+00:00"
+ },
+ {
   "kind": "deadline_soon",
   "uni": "UK",
   "text": "UK: «PhD Studentship - Sustainability-focused Agent-based Modelling for Aircraft Design with Manufacturing Flexibility» scade tra 14 giorni",
@@ -677,26 +698,5 @@
   "text": "Oxford: «Research Studentship in Control and Neuroscience» scade tra 14 giorni",
   "url": "https://eng.ox.ac.uk/study/research-studentships/research-studentship-in-control-and-neuroscience",
   "created_at": "2026-11-18T07:35:45+00:00"
- },
- {
-  "kind": "deadline_soon",
-  "uni": "Oxford",
-  "text": "Oxford: «Research Studentship in Control and Engineering Biology» scade tra 14 giorni",
-  "url": "https://eng.ox.ac.uk/study/research-studentships/research-studentship-in-control-and-engineering-biology",
-  "created_at": "2026-11-18T07:35:45+00:00"
- },
- {
-  "kind": "new_position",
-  "uni": "Oxford",
-  "text": "Nuova posizione Oxford: Research Studentship in Computational Fracture Mechanics",
-  "url": "https://eng.ox.ac.uk/study/research-studentships/research-studentship-in-computational-fracture-mechanics",
-  "created_at": "2026-11-16T22:10:56+00:00"
- },
- {
-  "kind": "new_position",
-  "uni": "EPFL",
-  "text": "Nuova posizione EPFL: PhD Student in FCC-ee Energy Calibration Studies and Polarization on Colliding Beams",
-  "url": "https://careers.epfl.ch/job/Lausanne-PhD-Student-in-FCC-ee-Energy-Calibration-Studies-and-Polarization-on-Colliding-Beams/1165808155/",
-  "created_at": "2026-11-16T22:10:56+00:00"
  }
 ]
