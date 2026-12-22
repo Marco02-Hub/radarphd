@@ -1,5 +1,12 @@
 [
  {
+  "kind": "deadline_soon",
+  "uni": "UK",
+  "text": "UK: «PhD Studentship - Optimising Sustainable Bioplastic Supply Chains: Modelling Nanocellulose Production in the UK» scade tra 14 giorni",
+  "url": "https://www.jobs.ac.uk/job/DTD939/phd-studentship-optimising-sustainable-bioplastic-supply-chains-modelling-nanocellulose-production-in-the-uk",
+  "created_at": "2026-12-22T00:42:11+00:00"
+ },
+ {
   "kind": "new_position",
   "uni": "UK",
   "text": "Nuova posizione UK: PhD Studentship - Are Digital Measures of Sleep-state Instability in Lewy Body Dementia Related to Cognition?",
@@ -690,13 +697,6 @@
   "uni": "Oxford",
   "text": "Oxford: «Research Studentship in Control Engineering» scade tra 14 giorni",
   "url": "https://eng.ox.ac.uk/study/research-studentships/research-studentship-in-control-engineering",
-  "created_at": "2026-11-18T07:35:45+00:00"
- },
- {
-  "kind": "deadline_soon",
-  "uni": "Oxford",
-  "text": "Oxford: «Research Studentship in Control and Neuroscience» scade tra 14 giorni",
-  "url": "https://eng.ox.ac.uk/study/research-studentships/research-studentship-in-control-and-neuroscience",
   "created_at": "2026-11-18T07:35:45+00:00"
  }
 ]
