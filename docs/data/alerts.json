@@ -2,6 +2,34 @@
  {
   "kind": "new_position",
   "uni": "UK",
+  "text": "Nuova posizione UK: PhD Studentship: University of Birmingham-Dyson PhD Studentship Surface Vibration Effects on Boiling Heat Transfer",
+  "url": "https://www.jobs.ac.uk/job/DUB784/phd-studentship-university-of-birmingham-dyson-phd-studentship-surface-vibration-effects-on-boiling-heat-transfer",
+  "created_at": "2026-12-23T23:03:11+00:00"
+ },
+ {
+  "kind": "new_position",
+  "uni": "UK",
+  "text": "Nuova posizione UK: PhD Studentship: Ion-Selective Membranes and Electrochemical Technologies for Lithium Extraction and Battery Recycling",
+  "url": "https://www.jobs.ac.uk/job/DUB796/phd-studentship-ion-selective-membranes-and-electrochemical-technologies-for-lithium-extraction-and-battery-recycling",
+  "created_at": "2026-12-23T23:03:11+00:00"
+ },
+ {
+  "kind": "new_position",
+  "uni": "UK",
+  "text": "Nuova posizione UK: PhD Studentship: Design and Qualification of Additively Manufactured Thermal-Fluid Components",
+  "url": "https://www.jobs.ac.uk/job/DUB790/phd-studentship-design-and-qualification-of-additively-manufactured-thermal-fluid-components",
+  "created_at": "2026-12-23T23:03:11+00:00"
+ },
+ {
+  "kind": "page_changed",
+  "uni": "EPFL",
+  "text": "EPFL: pagina modificata — Scuola dottorale EDME (Mechanics)",
+  "url": "https://www.epfl.ch/education/phd/edme-mechanics/",
+  "created_at": "2026-12-23T23:03:11+00:00"
+ },
+ {
+  "kind": "new_position",
+  "uni": "UK",
   "text": "Nuova posizione UK: PhD Studentship: EPSRC Studentship - Planning Resilient Multi-Vector Energy Systems for Extreme Weather",
   "url": "https://www.jobs.ac.uk/job/DUB775/phd-studentship-epsrc-studentship-planning-resilient-multi-vector-energy-systems-for-extreme-weather",
   "created_at": "2026-12-23T13:55:39+00:00"
@@ -669,34 +697,6 @@
   "uni": "Oxford",
   "text": "Oxford: «Research Studentship in Tensegrity Robotics» scade tra 14 giorni",
   "url": "https://eng.ox.ac.uk/study/research-studentships/research-studentship-in-tensegrity-robotics",
-  "created_at": "2026-11-18T20:37:45+00:00"
- },
- {
-  "kind": "page_changed",
-  "uni": "MIT",
-  "text": "MIT: pagina modificata — AeroAstro graduate admission",
-  "url": "https://aeroastro.mit.edu/education/graduate-admission/",
-  "created_at": "2026-11-18T20:37:45+00:00"
- },
- {
-  "kind": "new_position",
-  "uni": "Oxford",
-  "text": "Nuova posizione Oxford: Research Studentship in Solid Mechanics and Materials",
-  "url": "https://eng.ox.ac.uk/study/research-studentships/research-studentship-in-solid-mechanics-and-materials",
-  "created_at": "2026-11-18T20:37:45+00:00"
- },
- {
-  "kind": "new_position",
-  "uni": "Oxford",
-  "text": "Nuova posizione Oxford: Research Studentship in Tensegrity Robotics",
-  "url": "https://eng.ox.ac.uk/study/research-studentships/research-studentship-in-tensegrity-robotics",
-  "created_at": "2026-11-18T20:37:45+00:00"
- },
- {
-  "kind": "new_position",
-  "uni": "ETH",
-  "text": "Nuova posizione ETH: Doctoral Researcher in Energy Systems Modelling, Artificial Intelligence and Digitalization 100%, Zurich, fixed-term 18.11.2026                 |                 Chair of Energy Systems Analysis (ESA)",
-  "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_9IsXaApO43zfSPqD2k",
   "created_at": "2026-11-18T20:37:45+00:00"
  }
 ]
