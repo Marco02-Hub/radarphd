@@ -1,5 +1,19 @@
 [
  {
+  "kind": "new_position",
+  "uni": "UK",
+  "text": "Nuova posizione UK: PhD Studentship: EPSRC Studentship - Planning Resilient Multi-Vector Energy Systems for Extreme Weather",
+  "url": "https://www.jobs.ac.uk/job/DUB775/phd-studentship-epsrc-studentship-planning-resilient-multi-vector-energy-systems-for-extreme-weather",
+  "created_at": "2026-12-23T13:55:39+00:00"
+ },
+ {
+  "kind": "new_position",
+  "uni": "UK",
+  "text": "Nuova posizione UK: PhD in Computational Mechanics and Data-Driven Modelling of Composite Materials",
+  "url": "https://www.jobs.ac.uk/job/DUB745/phd-in-computational-mechanics-and-data-driven-modelling-of-composite-materials",
+  "created_at": "2026-12-23T13:55:39+00:00"
+ },
+ {
   "kind": "deadline_soon",
   "uni": "UK",
   "text": "UK: «PhD Studentship: Multiscale Optimisation of Aperiodic Lattice Metamaterials for Spatially-programmable Printed Structures» scade tra 14 giorni",
@@ -684,19 +698,5 @@
   "text": "Nuova posizione ETH: Doctoral Researcher in Energy Systems Modelling, Artificial Intelligence and Digitalization 100%, Zurich, fixed-term 18.11.2026                 |                 Chair of Energy Systems Analysis (ESA)",
   "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_9IsXaApO43zfSPqD2k",
   "created_at": "2026-11-18T20:37:45+00:00"
- },
- {
-  "kind": "deadline_soon",
-  "uni": "Oxford",
-  "text": "Oxford: «Research Studentship in Computational Fracture Mechanics» scade tra 14 giorni",
-  "url": "https://eng.ox.ac.uk/study/research-studentships/research-studentship-in-computational-fracture-mechanics",
-  "created_at": "2026-11-18T07:35:45+00:00"
- },
- {
-  "kind": "deadline_soon",
-  "uni": "Oxford",
-  "text": "Oxford: «British Open-ended Learning and Discovery (BOLD) Research Studentship» scade tra 14 giorni",
-  "url": "https://eng.ox.ac.uk/study/research-studentships/british-open-ended-learning-and-discovery-bold-research-studentship",
-  "created_at": "2026-11-18T07:35:45+00:00"
  }
 ]
