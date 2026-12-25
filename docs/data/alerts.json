@@ -2,6 +2,27 @@
  {
   "kind": "deadline_soon",
   "uni": "UK",
+  "text": "UK: «PhD Studentship: Actuated Microdevices for Oral Delivery of Biologics» scade tra 14 giorni",
+  "url": "https://www.jobs.ac.uk/job/DUB861/phd-studentship-actuated-microdevices-for-oral-delivery-of-biologics",
+  "created_at": "2026-12-25T06:12:08+00:00"
+ },
+ {
+  "kind": "deadline_soon",
+  "uni": "UK",
+  "text": "UK: «PhD Studentship: Development of an integrated EMAT-laser system for in-process quality monitoring in harsh manufacturing environments» scade tra 14 giorni",
+  "url": "https://www.jobs.ac.uk/job/DTW255/phd-studentship-development-of-an-integrated-emat-laser-system-for-in-process-quality-monitoring-in-harsh-manufacturing-environments",
+  "created_at": "2026-12-25T06:12:08+00:00"
+ },
+ {
+  "kind": "new_position",
+  "uni": "UK",
+  "text": "Nuova posizione UK: PhD Studentship: Actuated Microdevices for Oral Delivery of Biologics",
+  "url": "https://www.jobs.ac.uk/job/DUB861/phd-studentship-actuated-microdevices-for-oral-delivery-of-biologics",
+  "created_at": "2026-12-25T06:12:08+00:00"
+ },
+ {
+  "kind": "deadline_soon",
+  "uni": "UK",
   "text": "UK: «PhD Studentship: Machine Learning the Building Blocks of the Weather Forecast» scade tra 14 giorni",
   "url": "https://www.jobs.ac.uk/job/DTQ238/phd-studentship-machine-learning-the-building-blocks-of-the-weather-forecast",
   "created_at": "2026-12-24T06:13:44+00:00"
@@ -677,26 +698,5 @@
   "text": "UK: «PhD Studentship - (UoM-Peking) Mineral–Fluid–Rock Interactions for Sustainable Subsurface Energy Technologies» scade tra 14 giorni",
   "url": "https://www.jobs.ac.uk/job/DTP480/phd-studentship-uom-peking-mineralfluidrock-interactions-for-sustainable-subsurface-energy-technologies",
   "created_at": "2026-11-23T07:45:22+00:00"
- },
- {
-  "kind": "new_position",
-  "uni": "UK",
-  "text": "Nuova posizione UK: PhD Studentship: Machine Learning and Uncertainty Quantification for Complex Scientific Systems",
-  "url": "https://www.jobs.ac.uk/job/DTS643/phd-studentship-machine-learning-and-uncertainty-quantification-for-complex-scientific-systems",
-  "created_at": "2026-11-20T20:27:00+00:00"
- },
- {
-  "kind": "new_position",
-  "uni": "UK",
-  "text": "Nuova posizione UK: PhD Studentship: Intelligent Control and AI for Sustainable Mobility",
-  "url": "https://www.jobs.ac.uk/job/DTS652/phd-studentship-intelligent-control-and-ai-for-sustainable-mobility",
-  "created_at": "2026-11-20T20:27:00+00:00"
- },
- {
-  "kind": "new_position",
-  "uni": "UK",
-  "text": "Nuova posizione UK: PhD Studentship: Decoding Charge Dynamics in Triboelectric Nanogenerators with Physics-Informed Neural Networks",
-  "url": "https://www.jobs.ac.uk/job/DTS098/phd-studentship-decoding-charge-dynamics-in-triboelectric-nanogenerators-with-physics-informed-neural-networks",
-  "created_at": "2026-11-19T20:43:00+00:00"
  }
 ]
